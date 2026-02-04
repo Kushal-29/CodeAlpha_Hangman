@@ -4,7 +4,7 @@ This is a simple **text-based Hangman game** built in Python as part of my **Cod
 The game randomly selects a word, and the player must guess it letter-by-letter before running out of attempts.
 
 ---
-
+ 
 ## 🚀 Features
 
 * Random word selection from a predefined list
@@ -13,7 +13,7 @@ The game randomly selects a word, and the player must guess it letter-by-letter 
 * Shows guessed letters and masked word
 * Handles invalid inputs
 * Replay option after the game ends
-
+ 
 ---
 
 ## 📂 Project Structure
